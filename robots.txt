@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hamseapdirahman32-cmd.github.io/dar-al-yaqeen-school/sitemap.xml
